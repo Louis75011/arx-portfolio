@@ -129,32 +129,35 @@
       ]
     },
     {
-      "id": "chokate",
-      "titre": "Chokaté",
-      "secteur": "Torréfacteur · boutique WooCommerce",
-      "besoin": "Une boutique en ligne de cafés, thés et chocolats restée sans développeur après le départ en retraite du précédent.",
-      "travail": "Reprise en urgence de la maintenance et de la bonne marche du site, puis abonnements café, promotions, points fidélité et automatisations de courriels avec Brevo.",
+      "id": "studio-des-contes",
+      "titre": "Studio des contes",
+      "secteur": "Fictions radiophoniques pour enfants · livre illustré à écouter",
+      "besoin": "Un livre illustré avec un QR code par chapitre, mais aucune vitrine pour le présenter ni le vendre, et des audios imprimés à ne surtout pas casser.",
+      "travail": "Une vitrine du livre sur son WordPress : présentation, extraits à écouter, équipe et distribution, commande, espace libraires avec fiche titre PDF, bandeau de Noël qui revient seul chaque année. Les adresses des QR codes imprimés sont conservées.",
       "technologies": [
         "WordPress",
-        "WooCommerce",
-        "Elementor",
-        "Brevo"
+        "Thème sur mesure",
+        "Stripe",
+        "Umami",
+        "o2switch"
       ],
-      "resultat": "Boutique suivie depuis 2021 ; avis client 5 étoiles en décembre 2023.",
-      "url": "https://www.chokate.com",
-      "url_mentions": "https://arx-systema.fr/#temoignages",
-      "libelle_mentions": "Avis publiés sur le site",
-      "citation_mentions": "Toujours disponible, il a su mener à bien cette transition délicate et nécessaire.",
-      "source_citation": "Témoignage d'Aurélia W., recueilli par courriel (décembre 2023)",
+      "resultat": "Un site en ligne pour Noël, et des QR codes qui fonctionnent toujours.",
+      "url": "https://www.studiodescontes.fr/",
+      "url_mentions": "https://www.studiodescontes.fr/mentions-legales/",
+      "libelle_mentions": "Mentions légales",
+      "citation_mentions": "Site conçu par Arx Systema",
+      "source_citation": "Pied de page du site",
       "captures": {
         "bureau": null,
         "mobile": null
       },
       "type": "site",
       "vues": [
-        "chocolats",
-        "cafe",
-        "fidelite"
+        "dessins",
+        "ecouter",
+        "equipe",
+        "commander",
+        "professionnels"
       ]
     },
     {
@@ -209,7 +212,41 @@
       "captures": {
         "bureau": null,
         "mobile": null
-      }
+      },
+      "vues": [
+        "compteurs",
+        "taux",
+        "assistant"
+      ]
+    },
+    {
+      "id": "chokate",
+      "titre": "Chokaté",
+      "secteur": "Torréfacteur · boutique WooCommerce",
+      "besoin": "Une boutique en ligne de cafés, thés et chocolats restée sans développeur après le départ en retraite du précédent.",
+      "travail": "Reprise en urgence de la maintenance et de la bonne marche du site, puis abonnements café, promotions, points fidélité et automatisations de courriels avec Brevo.",
+      "technologies": [
+        "WordPress",
+        "WooCommerce",
+        "Elementor",
+        "Brevo"
+      ],
+      "resultat": "Boutique suivie depuis 2021 ; avis client 5 étoiles en décembre 2023.",
+      "url": "https://www.chokate.com",
+      "url_mentions": "https://arx-systema.fr/#temoignages",
+      "libelle_mentions": "Avis publiés sur le site",
+      "citation_mentions": "Toujours disponible, il a su mener à bien cette transition délicate et nécessaire.",
+      "source_citation": "Témoignage d'Aurélia W., recueilli par courriel (décembre 2023)",
+      "captures": {
+        "bureau": null,
+        "mobile": null
+      },
+      "type": "site",
+      "vues": [
+        "chocolats",
+        "cafe",
+        "fidelite"
+      ]
     },
     {
       "id": "franzforge",
